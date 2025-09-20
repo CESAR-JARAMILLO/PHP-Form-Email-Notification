@@ -1,0 +1,189 @@
+# PHP Contact Form - .gitignore
+
+# ===========================================
+# Environment & Configuration Files
+# ===========================================
+
+# Environment variables (contains sensitive data)
+.env
+.env.local
+.env.production
+.env.staging
+
+# Configuration files with sensitive data
+config/database.php
+config/mail.php
+
+# ===========================================
+# Dependencies & Package Management
+# ===========================================
+
+# Composer
+/vendor/
+composer.phar
+composer.lock
+
+# NPM (if you add frontend build tools later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===========================================
+# Logs & Data Storage
+# ===========================================
+
+# Application logs
+*.log
+logs/
+storage/logs/
+
+# Contact form submissions (contains user data)
+storage/contact.log
+storage/*.log
+
+# Session files
+storage/sessions/
+storage/framework/sessions/
+
+# Cache files
+storage/framework/cache/
+storage/framework/views/
+
+# ===========================================
+# System Files
+# ===========================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# ===========================================
+# IDE & Editor Files
+# ===========================================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PhpStorm/IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===========================================
+# Temporary Files
+# ===========================================
+
+# PHP temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Uploaded files (if you add file upload later)
+uploads/
+public/uploads/
+
+# ===========================================
+# Testing & Coverage
+# ===========================================
+
+# PHPUnit
+phpunit.xml
+.phpunit.result.cache
+coverage/
+tests/_output/
+
+# Code coverage
+clover.xml
+coverage.xml
+*.coverage
+
+# ===========================================
+# Build & Deployment
+# ===========================================
+
+# Build artifacts
+build/
+dist/
+public/build/
+
+# Deployment files
+deploy.sh
+deploy/
+.dockerignore
+
+# ===========================================
+# Security & Sensitive Files
+# ===========================================
+
+# Private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Database dumps
+*.sql
+*.dump
+
+# Backup files
+*.backup
+*.bak
+backup/
+
+# ===========================================
+# Documentation (Optional)
+# ===========================================
+
+# If you don't want to track generated docs
+docs/build/
+docs/_build/
+
+# ===========================================
+# Custom Project Files
+# ===========================================
+
+# Add any project-specific files to ignore here
+# Example:
+# custom-config/
+# local-scripts/
